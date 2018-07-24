@@ -1,0 +1,1 @@
+﻿#target Photoshop#include "FeedbackVariables.jsx"#include "FeedbackFunctions.jsx"var account = "ecellusa";var rating = "98.9%";update(account, rating);
